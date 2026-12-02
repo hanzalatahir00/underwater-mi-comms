@@ -1,0 +1,13 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# Machine-specific IDE files
+*.launch
+*.cfg
+.settings/
+.metadata/
+
+# Python
+__pycache__/
+*.pyc
